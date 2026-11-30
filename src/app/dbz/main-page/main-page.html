@@ -1,23 +1,14 @@
-
-
 <h1>Dragon Ball Z</h1>
-    <hr>
-    <div class="rom">
-      <div class="col">
-        <!--<h3>Personajes</h3>
-        <hr>
-        <ul>
-          @for (personaje of personajes; track $index) {
-            <li>{{personaje.nombre}} - {{personaje.poder}}</li>
-          }
-        </ul>-->
-        <app-personajes [personajes]="personajes"></app-personajes>
-        <div class="col">
-          <app-agregar (personajeAgregado)="agregarPersonaje($event)"></app-agregar>
-        </div>
+<hr />
+<div class="row">
+  <div class="col">
+    // SE IMPORTA EL COMPONENTE PERSONAJE QUE ES EL ARRAY DE PERSONAJES
+    <app-personajes [personajes]="personajes"></app-personajes>
+  </div>
 
-      </div>
-    </div>
-
-
-
+  <div class="col">
+    // Y AL COMPONENTE AGREGAR QUE LO QUE TIENE ES EL FORMULARIO PARA AGREGAR // PERSONAJE, EL
+    EMISOR DE EVENTO PARA ENVIAR AL PADRE Y REINICIA EL FORMULARIO
+    <app-agregar [nuevo]="nuevo" (personajeAgregado)="agregarPersonaje($event)"></app-agregar>
+  </div>
+</div>

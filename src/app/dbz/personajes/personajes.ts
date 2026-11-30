@@ -8,5 +8,5 @@ import { Personaje } from '../interfaces/dbz.interface';
   templateUrl: './personajes.html',
 })
 export class Personajes {
-  @Input() personajes: Personaje[] = [];
+  @Input() personajes: Personaje[] = []; // PROPERTY BINDING
 }
